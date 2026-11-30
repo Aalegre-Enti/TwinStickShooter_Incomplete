@@ -13,7 +13,7 @@ public class RaycastGun : MonoBehaviour
         line.startColor = new Color(line.startColor.r, line.startColor.g, line.startColor.b, line.startColor.a - Time.deltaTime * lineFadeSpeed);
         line.endColor = new Color(line.endColor.r, line.endColor.g, line.endColor.b, line.endColor.a - Time.deltaTime * lineFadeSpeed);
 
-        if (Input.GetButtonDown("Fire1"))
+        if (InputManager.input.Player.Attack.WasPressedThisFrame())
         {
             line.startColor = new Color(line.startColor.r, line.startColor.g, line.startColor.b, 1);
             line.endColor = new Color(line.endColor.r, line.endColor.g, line.endColor.b, 1);

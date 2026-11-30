@@ -7,7 +7,7 @@ public class GrenadeLauncher : MonoBehaviour
     public GameObject grenade;
     void Update()
     {
-        if (Input.GetButtonDown("Fire2"))
+        if (InputManager.input.Player.Interact.WasPressedThisFrame())
         {
             Instantiate(grenade, transform.position, transform.rotation);
         }
